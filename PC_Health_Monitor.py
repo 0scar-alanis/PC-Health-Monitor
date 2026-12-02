@@ -44,7 +44,7 @@ CPU_frame.grid_propagate(0)
 Memory_frame = tk.Frame(root, width = 400, height = 400,background = "yellow")
 
 #set Disk frame position
-Memory_frame.grid(row = 0, column = 1)
+Memory_frame.grid(row = 1, column = 0)
 
 
 Memory_label = tk.Label(Memory_frame, text = "Memory", font = "Arial 12", background = "pink", relief = "solid")
@@ -81,6 +81,15 @@ RAM_frame.grid_propagate(0)
 GPU_frame = tk.Frame(root, width = 400, height = 400, background = "red")
 
 GPU_frame.grid(row = 1, column = 1)
+
+GPU_label  = tk.Label(GPU_frame, text = "GPU", font = "Ariel 12", background = "pink", relief = "solid")
+
+GPU_label.grid()
+
+GPU_frame.columnconfigure(0, weight = 1)
+
+GPU_frame.grid_propagate(0)
+
 
 #----------------------------------------------------------------------------------------------------------------------#
 
