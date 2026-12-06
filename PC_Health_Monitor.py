@@ -1,6 +1,5 @@
-
-#import the module 
 import tkinter as tk
+from cpu_frame import create_cpu_frame
 
 root = tk.Tk()
 
@@ -18,8 +17,8 @@ root.geometry("800x800")
 #The following code creates a frame for the CPU information and sets its dimensions, position, and label.
 
 #set dimensions for CPU frame
-cpu_frame = tk.Frame(root, width = 400, height = 400, background = "navy")
 
+cpu_frame = create_cpu_frame(root)
 #set CPU frame position
 cpu_frame.grid(row = 0, column = 0)
 
@@ -28,8 +27,6 @@ cpu_label = tk.Label(cpu_frame, text = "CPU", font = "Arial 12", background = "p
 
 #set the column weight for the CPU frame to center the label
 cpu_frame.columnconfigure(0, weight = 1)
-
-#center the CPU label in the CPU frame
 
 #slaps the CPU label onto the CPU frame
 cpu_label.grid()
