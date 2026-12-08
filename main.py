@@ -16,24 +16,14 @@ root.geometry("800x800")
 
 
 #----------------------------------------------------------------------------------------------------------------------#
-
+# create an instance variable and call the frame method
 cpu_frame = create_cpu_frame(root)
 
-#set CPU frame position
+# set CPU frame position
 cpu_frame.grid(row = 0, column = 0)
 
-cpu_frame.columnconfigure(0, weight = 1)
-
-#create 
+# create cpu title label
 cpu_title_label = create_cpu_title_label(cpu_frame)
-
-# attach label to cpu frame
-cpu_title_label.grid()
-
-#all widgets propagate their dimensions. 
-#when you want to make them fit to be a certain size,
-#w.grid_propagate(0) where w is the widget whose size you want to forces
-cpu_frame.grid_propagate(0)
 
 #----------------------------------------------------------------------------------------------------------------------#
 #set dimesions for Disk frame
