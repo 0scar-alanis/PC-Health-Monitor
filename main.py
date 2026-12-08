@@ -21,10 +21,6 @@ cpu_frame = create_cpu_frame(root)
 
 # set CPU frame position
 cpu_frame.grid(row = 0, column = 0)
-
-# create cpu title label
-cpu_title_label = create_cpu_title_label(cpu_frame)
-
 #----------------------------------------------------------------------------------------------------------------------#
 #set dimesions for Disk frame
 memory_frame = tk.Frame(root, width = 400, height = 400,background = "yellow")
