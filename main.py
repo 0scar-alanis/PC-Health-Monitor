@@ -1,9 +1,15 @@
 import tkinter as tk
 
-# local modules
-from cpu_frame import create_cpu_frame, create_cpu_title_label
-
 root = tk.Tk()
+
+# local modules
+from cpu_frame import create_cpu_frame
+
+from network_frame import create_network_frame
+
+from memory_frame import create_memory_frame
+
+from disks_frame import create_disks_frame
 
 # make the window non-resizable
 root.resizable(False, False)
@@ -14,63 +20,24 @@ root.title("PC Health Monitor")
 # set window dimnesions
 root.geometry("800x800")
 
-
 #----------------------------------------------------------------------------------------------------------------------#
-# create an instance variable and call the frame method
 cpu_frame = create_cpu_frame(root)
 
-# set CPU frame position
 cpu_frame.grid(row = 0, column = 0)
 #----------------------------------------------------------------------------------------------------------------------#
-#set dimesions for Disk frame
-memory_frame = tk.Frame(root, width = 400, height = 400,background = "yellow")
+memory_frame = create_memory_frame(root)
 
-#set Disk frame position
-memory_frame.grid(row = 1, column = 0)
-
-memory_label = tk.Label(memory_frame, text = "Memory", font = "Arial 12", background = "pink", relief = "solid")
-
-#set the column weight for the Memory frame to center the label
-memory_frame.columnconfigure(0, weight = 1)
-
-#slaps the label onto the Memory frame 
-memory_label.grid()
-
-#all widgets propagate their dimensions. 
-#when you want to make them fit to be a certain size,
-#w.grid_propagate(0) where w is the widget whose size you want to forces
-memory_frame.grid_propagate(0)
+memory_frame.grid(row=1, column=0)
 
 #----------------------------------------------------------------------------------------------------------------------#
-#set dimensions for RAM_frame
-network_frame = tk.Frame(root, width = 400, height = 400, background = "green")
+network_frame = create_network_frame(root)
 
-network_frame.grid(row = 0, column = 1)
-
-network_label = tk.Label(network_frame, text = "Network", font = "Arial 12", background = "pink", relief = "solid")
-
-#sets the column weight for the RAM frame to center the label
-network_frame.columnconfigure(0, weight = 1)
-
-network_label.grid()
-
-network_frame.grid_propagate(0)
+network_frame.grid(row=0, column=1)
 
 #----------------------------------------------------------------------------------------------------------------------#
-#set dimensions for the GPU frame 
+disks_frame = create_disks_frame(root)
 
-disks_frame = tk.Frame(root, width = 400, height = 400, background = "red")
-
-disks_frame.grid(row = 1, column = 1)
-
-disks_label  = tk.Label(disks_frame, text = "Disks", font = "Arial 12", background = "pink", relief = "solid")
-
-disks_label.grid()
-
-disks_frame.columnconfigure(0, weight = 1)
-
-disks_frame.grid_propagate(0)
-
+disks_frame.grid(row=1, column=1)
 
 #----------------------------------------------------------------------------------------------------------------------#
 
