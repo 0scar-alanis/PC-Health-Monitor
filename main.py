@@ -40,7 +40,5 @@ disks_frame = create_disks_frame(root)
 disks_frame.grid(row=1, column=1)
 
 #----------------------------------------------------------------------------------------------------------------------#
-
-
 #program goes brrr
 root.mainloop() 

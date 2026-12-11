@@ -9,5 +9,4 @@ def create_disks_frame(parent):
 
 def create_disks_label_title(frame):
     disks_title_label = tk.Label(frame, text="Disks", font="Arial 12", background="pink", relief="solid")
-    
     disks_title_label.grid()
