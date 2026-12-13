@@ -10,3 +10,4 @@ def create_network_frame(parent):
 def create_network_title_label(frame):
     network_title_label = tk.Label(frame, text="Network", font="Arial 12", background="Pink", relief="solid")
     network_title_label.grid()
+
