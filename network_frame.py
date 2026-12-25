@@ -14,30 +14,29 @@ def create_network_frame(parent):
     return network_frame
 
 def network_title_label(frame):
-    network_title = tk.Label(frame, text="Network:", font="Arial 12", background="white", relief="solid")
+    network_title = tk.Label(frame, text="Network", font="Arial 14", background="white", relief="raised")
     network_title.grid()
 
 def network_interface_label(frame):
-    network_interface = tk.Label(frame, text="Network Interface:", font="Arial 12", background="white", relief="solid")
+    network_interface = tk.Label(frame, text="Network Interface:", font="Arial 12", background="white", relief="ridge")
     network_interface.grid(sticky="w")
 
 def IPv4Address_label(frame):
-    IPv4_address = tk.Label(frame, text="IPv4Address:", font="Arial 12", background="white", relief="solid")
+    IPv4_address = tk.Label(frame, text="IPv4Address:", font="Arial 12", background="white", relief="ridge")
     IPv4_address.grid(sticky="w")
 
 def mac_address_label(frame):
-    mac_address = tk.Label(frame, text="MAC Address:", font="Arial 12", background="white", relief="solid")
+    mac_address = tk.Label(frame, text="MAC Address:", font="Arial 12", background="white", relief="ridge")
     mac_address.grid(sticky="w")
 
 def subnet_mask_label(frame):
-    subnet_mask = tk.Label(frame, text="Subnet Mask:", font="Arial 12", background="white", relief="solid")
+    subnet_mask = tk.Label(frame, text="Subnet Mask:", font="Arial 12", background="white", relief="ridge")
     subnet_mask.grid(sticky="w")
 
 def interface_status_label(frame):
-    interface_status = tk.Label(frame, text="Interface Label:", font="Arial 12", background="white", relief="solid")
+    interface_status = tk.Label(frame, text="Interface Label:", font="Arial 12", background="white", relief="ridge")
     interface_status.grid(sticky="w")
 
 def link_speed_label(frame):
-    link_speed_label = tk.Label(frame, text="Link Speed:", font="Arial 12", background="white", relief="solid")
+    link_speed_label = tk.Label(frame, text="Link Speed:", font="Arial 12", background="white", relief="ridge")
     link_speed_label.grid(sticky="w")
-
