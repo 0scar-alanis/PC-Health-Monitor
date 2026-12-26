@@ -18,13 +18,16 @@ def create_disks_frame(parent):
     disk_free_label(disks_frame)
     display_disk_free(disks_frame)
     disk_usage_label(disks_frame)
+    display_disk_usage(disks_frame)
     disk_bytes_read_label(disks_frame)
+    display_bytes_read(disks_frame)
     disk_bytes_written_label(disks_frame)
+    display_bytes_written(disks_frame)
     return disks_frame
 
 
 def disks_label_title(frame):
-    disks_title_label = tk.Label(frame, text="Disks", font="Arial 14", background="white", relief="raised")
+    disks_title_label = tk.Label(frame, text="Disks", font="Arial 15", background="white", relief="raised")
     disks_title_label.grid()
 
 def device_label(frame):
@@ -79,14 +82,22 @@ def disk_usage_label(frame):
     disk_usage = tk.Label(frame, text="Disk Usage:", font="Arial 12", background="white", relief="ridge")
     disk_usage.grid(sticky="w")
 
+def display_disk_usage(frame):
+    print_disk_usage = tk.Label(frame, text="Result", font="Arial 12", background="white", relief="ridge")
+    print_disk_usage.grid(column=1, row=7,sticky="e")
+
 def disk_bytes_read_label(frame):
     disk_bites_read = tk.Label(frame, text="Disk Bytes Read:", font="Arial 12", background="white", relief="ridge")
     disk_bites_read.grid(sticky="w")
+
+def display_bytes_read(frame):
+    print_disk_bytes_read = tk.Label(frame, text="Result", font="Arial 12", background="white", relief="ridge")
+    print_disk_bytes_read.grid(column=1, row=8, sticky="e")
 
 def disk_bytes_written_label(frame):
     disk_bytes_written = tk.Label(frame, text="Disk Bytes Written:", font="Arial", background="white", relief="ridge")
     disk_bytes_written.grid(sticky="w")
 
-def disk_bytes_read_speed_label(frame):
-    disk_bytes_read_speed = tk.Label(frame, text="Disk Read Speed:", font="Arial 12", background="white", relief="ridge")
-    disk_bytes_read_speed.grid(sticky="w")
+def display_bytes_written(frame):
+    print_disk_bytes_written = tk.Label(frame, text="Result", font="Arial 12", background="white", relief="ridge")
+    print_disk_bytes_written.grid(column=1, row=9, sticky="e")

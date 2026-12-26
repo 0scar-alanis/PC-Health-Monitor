@@ -16,7 +16,7 @@ def create_cpu_frame(parent):
     return cpu_frame
 
 def cpu_title_label(frame):
-    cpu_title_label = tk.Label(frame, text="CPU", font="Arial 14", background="white", relief="raised")
+    cpu_title_label = tk.Label(frame, text="CPU", font="Arial 15", background="white", relief="raised")
     cpu_title_label.grid()
 
 def cpu_usage_label(frame):
