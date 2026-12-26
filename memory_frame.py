@@ -14,7 +14,9 @@ def create_memory_frame(parent):
     ram_usage_label(memory_frame)
     display_ram_usage(memory_frame)
     total_swap_label(memory_frame)
+    display_total_swap(memory_frame)
     used_swap_label(memory_frame)
+    display_used_swap(memory_frame)
     return memory_frame
 
 def memory_title_label(frame):
@@ -57,6 +59,14 @@ def total_swap_label(frame):
     total_swap_label = tk.Label(frame, text="Total Swap:", font="Arial 12", background="white", relief="ridge")
     total_swap_label.grid(sticky="w")
 
+def display_total_swap(frame):
+    print_total_swap = tk.Label(frame, text="Result", font="Arial 12", background="white", relief="ridge")
+    print_total_swap.grid(column=1, row=5,sticky="e")
+
 def used_swap_label(frame):
     used_swap_label = tk.Label(frame, text="Used Swap", font="Arial 12", background="white", relief="ridge")
     used_swap_label.grid(sticky="w")
+
+def display_used_swap(frame):
+    print_used_swap = tk.Label(frame, text="Result", font="Arial 12", background="white", relief="ridge")
+    print_used_swap.grid(column=1, row=6,sticky="e")
