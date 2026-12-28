@@ -1,14 +1,20 @@
 import tkinter as tk
 
+import psutil as psu
+
+cpu_percent = psu.cpu_percent(interval=1, percpu=False)
+
+cpu_count = psu.cpu_count(logical=False)
+
 def create_cpu_frame(parent):
-    cpu_frame = tk.Frame(parent, width=400, height=400, background="lightgrey")
+    cpu_frame = tk.Frame(parent, width=400, height=400, background="darkgrey")
     cpu_frame.columnconfigure(0, weight = 1)
     cpu_frame.grid_propagate(0)
     cpu_title_label(cpu_frame)
-    cpu_usage_label(cpu_frame)
-    display_cpu_usage(cpu_frame)
-    physical_cores_label(cpu_frame)
-    display_physical_cores(cpu_frame)
+    cpu_percent_label(cpu_frame)
+    display_cpu_percent(cpu_frame)
+    cpu_count_label(cpu_frame)
+    display_cpu_count(cpu_frame)
     cpu_cores_label(cpu_frame)
     display_cpu_cores(cpu_frame)
     cpu_frequency_label(cpu_frame)
@@ -19,23 +25,23 @@ def cpu_title_label(frame):
     cpu_title_label = tk.Label(frame, text="CPU", font="Arial 15", background="white", relief="raised")
     cpu_title_label.grid()
 
-def cpu_usage_label(frame):
-    cpu_usage_label = tk.Label(frame, text="CPU Usage:", font="Arial 12", background="white", relief="ridge",)
-    cpu_usage_label.grid(sticky="w")
-
-def display_cpu_usage(frame):
-    print_cpu_usage = tk.Label(frame, text="Result", font="Arial 12", background="white", relief="ridge")
-    print_cpu_usage.grid(column=1, row=1,sticky="e")
+def cpu_percent_label(frame):
+    cpu_percent_label = tk.Label(frame, text="CPU Percent:", font="Arial 12", background="white", relief="ridge",)
+    cpu_percent_label.grid(sticky="w")
     
-def physical_cores_label(frame):
-    physical_cores_label = tk.Label(frame, text="Physical Cores:", font="Arial 12", background="white", relief="ridge")
-    physical_cores_label.grid(sticky="w")
+def display_cpu_percent(frame):
+    print_cpu_percent = tk.Label(frame, text=(f'{cpu_percent}%'), font="Arial 12", background="white", relief="ridge")
+    print_cpu_percent.grid(column=1, row=1,sticky="e")
+    
+def cpu_count_label(frame):
+    cpu_count_label = tk.Label(frame, text="CPU Count:", font="Arial 12", background="white", relief="ridge")
+    cpu_count_label.grid(sticky="w")
 
-def display_physical_cores(frame):
-    print_physical_cores = tk.Label(frame, text="Result", font="Arial 12", background="white", relief="ridge")
-    print_physical_cores.grid(column=1, row=2,sticky="e")
+def display_cpu_count(frame):
+    print_cpu_count = tk.Label(frame, text=(f'{cpu_count}'), font="Arial 12", background="white", relief="ridge")
+    print_cpu_count.grid(column=1, row=2,sticky="e")
 
-def display_physical_cores(frame):
+def display_cpu_count(frame):
     print_physical_cores = tk.Label(frame, text="Result", font="Arial 12", background="white", relief="ridge")
     print_physical_cores.grid(column=1, row=2, sticky="e")
 

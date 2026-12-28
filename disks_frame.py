@@ -1,7 +1,7 @@
 import tkinter as tk
 
 def create_disks_frame(parent):
-    disks_frame = tk.Frame(parent, width=400, height=400, background="lightgrey")
+    disks_frame = tk.Frame(parent, width=400, height=400, background="darkgrey")
     disks_frame.columnconfigure(0, weight=1)
     disks_frame.grid_propagate(0)
     disks_label_title(disks_frame)

@@ -1,7 +1,7 @@
 import tkinter as tk
 
 def create_memory_frame(parent):
-    memory_frame = tk.Frame(parent, width=400, height=400, background="lightgrey")
+    memory_frame = tk.Frame(parent, width=400, height=400, background="darkgrey")
     memory_frame.columnconfigure(0, weight=1)
     memory_frame.grid_propagate(0)
     memory_title_label(memory_frame)

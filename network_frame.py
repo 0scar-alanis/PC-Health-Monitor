@@ -1,7 +1,7 @@
 import tkinter as tk
 
 def create_network_frame(parent):
-    network_frame = tk.Frame(parent, height=400, width=400, background="lightgrey")
+    network_frame = tk.Frame(parent, height=400, width=400, background="darkgrey")
     network_frame.columnconfigure(0, weight=1)
     network_frame.grid_propagate(0)
     network_title_label(network_frame)
